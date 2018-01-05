@@ -1,6 +1,6 @@
 # November 2018 Armistice Centennial Trip
 
-Current Map - see https://drive.google.com/open?id=1nBiWsk4fY7BcTzVhqFsvYFNzn-Lt26d5&usp=sharing
+Current Map - see [Armistice Centennial](https://drive.google.com/open?id=1nBiWsk4fY7BcTzVhqFsvYFNzn-Lt26d5&usp=sharing)
 
 Travel Buddy:  TBD  !!!!
 
