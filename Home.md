@@ -16,17 +16,35 @@ Travel Buddy:  TBD  !!!!
 * drive to Dunkirk / Petit-Synth airfield
 * Overnight in Dunkirk
 ### Thursday Nov 8
+* drive to Varnessas airfield, chateau
+* lunch in Bruges
+* Afternoon to Ypres, WWI sights
+* Overnight in Ypres
 ### Friday Nov 9
+* Airfields - drive to Auxi-le-Chateau, Soncampe
+* Drive through Cambrai, Awoingt
+* Overnight in Reims
 ### Saturday Nov 10
+* Drive to Verdun, see WWI sights
+* Overnight in Verdun
 ### Sunday Nov 11
+* Drive through other WWI sights
+* Visit Toul airfield
+* To Nancy and Anniversary!
+* Overnight in Nancy
 ### Monday Nov 12
+* Train back to Paris
+* Paris misc
 ### Tuesday Nov 13
-
+* leave France
 
 ## Todo:
 * French lessons: enroll in [DuoLingo](https://www.duolingo.com/)
+* Ypres reservation
+* Verdun reservaation
+* Nancy centennial events ??
 * budget
-* trip packing
+* trip packing plans
 
 ## Tech
 * Verizon - intl roaming, $10/day
