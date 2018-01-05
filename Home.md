@@ -20,7 +20,9 @@ Travel Buddy:  TBD  !!!!
 * lunch in Bruges
 * Afternoon to Ypres, WWI sights
 * Overnight in Ypres
+* Or Arras?
 ### Friday Nov 9
+* Quick stop at Agincourt?
 * Airfields - drive to Auxi-le-Chateau, Soncampe
 * Drive through Cambrai, Awoingt
 * Overnight in Reims
