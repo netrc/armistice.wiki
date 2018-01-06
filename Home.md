@@ -47,14 +47,20 @@ Travel Buddy:  TBD  !!!!
 * Nancy centennial events ??
 * budget
 * trip packing plans
+** note - need to be able to carry all luggage a couple times; Paris airport to train, around Gare du Nord station, out of Gare d'Est station, and every night into a new hotel!
+** I'm planning on packing minimum - one bag for clothes/kit, one shoulder/computer case for tech
 
 ## Tech
 * Verizon - intl roaming, $10/day
+** How to check internet availability??  
 * charger converters
 * cameras
 
 ### Tips
-* use ATMs for Euro cash...
-* credit cards will work?
-
+* money
+** use ATMs for Euro cash...
+** credit cards will work?
+* Language
+** Android Google translate works great
+** Practicing @ https://duolingo.com
 
