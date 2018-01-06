@@ -18,6 +18,8 @@ Travel Buddy:  TBD  !!!!
 * drive to Boulogne; should get there for lunch
 * drive to Dunkirk / Petit-Synth airfield
 * Overnight in Dunkirk
+** ? Aux Waterzooi  - http://aux-waterzooi.fr/
+** https://goo.gl/maps/LSGV3JyxLpv
 ### Thursday Nov 8
 * drive to Varnessas airfield, chateau
 * lunch in Bruges
