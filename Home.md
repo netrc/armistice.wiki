@@ -10,9 +10,12 @@ Travel Buddy:  TBD  !!!!
 ### Tuesday Nov 6
 * arrive paris
 * misc paris sightseeing / fight jet lag
+* purchase cigars and emergency scotch 
 ### Wednesday Nov 7
 * train to calais, pick up hertz rental
-* drive to Boulogne
+** https://www.trainline.eu/train-times/paris-to-calais
+** E.g. 7:40am - 9:33am
+* drive to Boulogne; should get there for lunch
 * drive to Dunkirk / Petit-Synth airfield
 * Overnight in Dunkirk
 ### Thursday Nov 8
