@@ -6,6 +6,8 @@ Trello Board - https://trello.com/b/CUJAPor5/armistice-centennial
 
 Slack - https://netrc.slack.com/
 
+Script - https://storywriter.amazon.com/scripts/eFFHvZBFsrOQ
+
 Travel Buddy:  Mark,  others?
 
 ## Script
