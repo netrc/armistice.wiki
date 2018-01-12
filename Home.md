@@ -10,7 +10,7 @@ Travel Buddy:  Mark,  others?
 
 ## Script
 
-FilmScript
+[FilmScript]
 
 ## Draft Itinerary
 ### Monday Nov 5
